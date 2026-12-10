@@ -1,0 +1,35 @@
+.side-bar{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    top: 60px;
+    width: 70px;
+    background-color: rgb(255, 255, 255);
+    z-index: 200;
+}
+
+.side-bar-link{
+    background-color: rgb(255, 255, 255);
+    height: 74px;
+    transition: background-color 0.15s;
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+.side-bar-link:hover{
+    background-color: rgb(237, 239, 241);
+    cursor: pointer;
+}
+
+.side-bar-icon{
+    width: 24px;
+    margin-bottom: 7px;
+}
+
+.side-bar-title{
+    font-size: 10px;
+    font-family: Roboto, Arial;
+}
